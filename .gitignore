@@ -1,7 +1,11 @@
-# Local data exports and SQLite database
-*.db
-*.sqlite
-*.sqlite3
+# Regenerable local copies of public UCI data
 data/*.csv
+data/*.db
+data/*.sqlite
+*.sqlite3
+*.xls
+# Model output and Python intermediates
+credit_risk_test_predictions.csv
 __pycache__/
 .ipynb_checkpoints/
+*.pyc
