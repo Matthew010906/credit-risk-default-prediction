@@ -1,6 +1,4 @@
 # credit-risk-default-prediction
-# Credit Risk Analytics & Default Prediction
-
 
 This project examines historical credit-card repayment behaviour, identifies customer segments with elevated observed default rates, and compares machine-learning models for predicting the next-month default indicator.
 
